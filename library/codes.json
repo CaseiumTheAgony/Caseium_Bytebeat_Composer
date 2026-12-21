@@ -2964,6 +2964,133 @@
         "sampleRate": 11025,
         "codeOriginal": "(((((((t*[4,4.2,3.55,4.2][(t>>13) % 4]/([2,1][(t>>11) % 2]))%128 + (25000/log10(t%4096))/5)%256 / 2) * 1 + sin(t/[5,4.75,5.8,4.75][(t>>13) % 4]/4)*((100+(t % 4096))/60)+64) | t>>11)%256 * -(t & 2**19 ? (t & 2**15 & 2**13 ? (2**floor(log2(1 / (1-((t%2**19)/2**19))))) : (1-((t % 2**15)>>10))) : 2**floor(log2(1 / (1-((t%2**19)/2**19)))))) ^ random()*(50000/((t+4096)%8192)) ^ ((t>>18 & t>>17 & t>>16 & 1) ? random()*((t>>8)%256) : 255)/3)"
     },
+	{
+		"author": "hcdphobe",
+		"children": [
+			{
+				"name": "siren",
+				"url": "https://dollchan.net/btb/res/163.html#164",
+				"date": "Aug 28, 2022",
+				"sampleRate": 44100,
+				"codeOriginal": "t*=20,[1,1,1,2,3.5,4.1,2.51,1.9][t>>11&7]*t/128*(-t>>16&15)%+(t>>10)"
+			},
+			{
+				"name": "my pwm song here XD",
+				"url": "https://dollchan.net/btb/res/163.html#434",
+				"date": "Feb 20, 2023",
+				"sampleRate": 22050,
+				"codeOriginal": "this.gc??=0,gc+=1.2,w=c=>(gc*((gc>>12&3|gc>>13&3&gc>>14&3|-gc>>15&3)/((gc>>12&3)+3)/c)&127)+32&128,w(2)/2+w(1)/2+w(.5)/2"
+			},
+			{
+				"name": "47c",
+				"url": "https://dollchan.net/btb/res/163.html#518",
+				"date": "Mar 3, 2023",
+				"sampleRate": 44100,
+				"codeOriginal": "w=t/2*(-t>>19&3|t>>13&3)/(2+(t>>14&3)),w|w*1.01"
+			},
+			{
+				"name": "C24 harmony",
+				"remix": {
+					"author": "miiro",
+					"name": "Sierpinski harmony",
+					"url": "https://youtu.be/qlrs2Vorw2Y?t=2m14s"
+				},
+				"url": "https://dollchan.net/btb/res/163.html#518",
+				"date": "Mar 4, 2023",
+				"codeOriginal": "5*t&t>>6|3*t&t>>7|7*t&t>>4|9*t&t>>10"
+			},
+			{
+				"name": "The Hodic",
+				"url": "https://dollchan.net/btb/res/163.html#528",
+				"date": "Mar 6, 2023",
+				"sampleRate": 44100,
+				"codeOriginal": "t/=1.2,b=e=>t/e*1.503*(t>>12&3^(-t>>15)%4)*(((t>>18)%4)+1)&255,s=e=>t/e*1.503*(((t>>18)%4)+1)&255,((b(1)/5+b(2.01)/5+b(4.01)/4+s(4)/5+s(2)/5)/1.2+sin(1000/(t%16384+256)**.04)*48)/1.4+48"
+			},
+			{
+				"name": "TΣLΣѴISIФИ",
+				"remix": {
+					"author": "Chasyxx",
+					"name": "Game (C R O S S)",
+					"url": "https://www.reddit.com/r/bytebeat/comments/vs8dtg/game_c_r_o_s_s/"
+				},
+				"url": "https://dollchan.net/btb/res/163.html#680",
+				"date": "Mar 22, 2023",
+				"sampleRate": 32000,
+				"codeOriginal": "t*=12288/32e3,l=t/16384,k=t*[1.02,1.215,1.53,1.53,1.02,1.215,1.53,1.36][(t>>15)%8]>>1,y=(k)%63,g=(k)%64,v=32*random()*(1-(1&t>>10))+(t*[sin(t>>4),sin(t>>1)][(t>>13)%2]&-t>>7&63),e=((l>16)*4*(t*[1.025,.5125,.765,0,0,0,0,0,1.22,.61,.91,0,0,0,0,0,1.1425,.57125,.8625,0,0,0,0,0,.8625,.57125,1.725,0,0,0,0,0][(t>>12)%32]&16)),((l<31||l>32)*(k/2%64+(y+g)*(t>>12&1|((t&16384)?(8-t>>10&1):0)))+(random()*((t>>8)%64))*(l>15&&l<16||l>31&&l<32)+e+((l>32&&l<63.5)||l>64)*((3e3/(t&(l>58?l>60?l>62?l>63?l>64?8191:1023:2047:4095:8191:16383))&1)*96)+((k*2<<(t>>8&1))%64)*(l>32)+(l>64)*v*1.4)/2"
+			},
+			{
+				"name": "0xc0000034",
+				"url": "https://dollchan.net/btb/res/163.html#685",
+				"date": "Mar 25, 2023",
+				"sampleRate": 44100,
+				"codeOriginal": "z=0xc0000034,k=4096,u=2*t*1.5**[6,5,4,5][t>>15&3]*z/k&127,v=2*t*1.5**[5,6,5,6,5,6,4,5][t>>13&7]*z/k&127,u+v"
+			},
+			{
+				"name": "engine sawer",
+				"url": "https://dollchan.net/btb/res/163.html#989",
+				"date": "May 2, 2023",
+				"sampleRate": 44100,
+				"mode": "Signed Bytebeat",
+				"codeOriginal": "tan(t>>(t/125)*t>>9)"
+			},
+			{
+				"name": "rOkanroll.BIO",
+				"url": "https://dollchan.net/btb/res/163.html#1072",
+				"date": "May 24, 2023",
+				"codeOriginal": "t<<=2,z=[0.035,.23,.44,.65][t>>15&3],7.85*t*2**z/12^64^48*sin(t/65536*PI)|t>>(t&16384?5:6)|(random()*255|t>>6)*(t>>14&1)^(125555/(t&(t&16384?4095:8191))**.01)"
+			},
+			{
+				"name": "Maidware",
+				"url": "https://dollchan.net/btb/res/163.html#1105",
+				"date": "May 28, 2023",
+				"sampleRate": 32000,
+				"codeOriginal": "z=t/.9,v=w=>(((z*w)<<(z*w&1))+(z/1.01*w)>>(z*w&3))&255,(v(6+(z>>17&1)+(z>>15&7)))*(sin(9e3/(8192+z%32768)))/1.4+((((t*.996&1)-1)&&24)+(48*random()))*(-z&16383)/8992*(1==(z>>14&3))"
+			},
+			{
+				"name": "Delclum",
+				"url": "https://dollchan.net/btb/res/163.html#3446",
+				"date": "May 2, 2024",
+				"sampleRate": 8268.75,
+				"codeOriginal": "t/=4.3,u='VWXZABCDEFFGJHKMNOPQRSUU',e=r=>u.charCodeAt(t/r%u.length)*10.1-132,e(.5)<<e(64)"
+			},
+			{
+				"name": "the song, made for fourth of july",
+				"url": "https://dollchan.net/btb/res/163.html#3898",
+				"date": "Jul 4, 2024",
+				"sampleRate": 32000,
+				"mode": "Signed Bytebeat",
+				"codeOriginal": "t||(a=b=0),r=t/1.2,e=(t*2**(([-7,5,-7,5,0,-12,-4,2][r>>12&7]-12)/12)%128+((r>>9&7)==0?16:32)&128)/exp(r%4096/2048),a+=(e-a)/256,b+=(e-a-b)"
+			},
+			{
+				"name": "Ta Te An Di",
+				"url": "https://dollchan.net/btb/res/163.html#4417",
+				"date": "Sep 11, 2024",
+				"sampleRate": 32768,
+				"mode": "Signed Bytebeat",
+				"codeOriginal": "t||(a=b=d=0),d+=(exp(t%8192/2**11.5)-d)/32,clamp=m=>min(127,max(-127,m)),c=m=>{m==NaN?-9e9:m,output=0;for(let i=1;i<(2+(t>>16&3)+(t>>18&3));i++){output+=(t/4.15*i*2**(m/12)&64)/i/d};return output/2},o=c([9,4,2,4][t>>13&3])+(sin((t>>2|0)**3)>.5?32:0)/exp((t+16384)%32768/2**9.5),a+=(e=o-a)/256,b+=(e*2-b),clamp(b)"
+			},
+			{
+				"name": "Radatad",
+				"url": "https://dollchan.net/btb/res/163.html#4724",
+				"date": "Oct 22, 2024",
+				"sampleRate": 48000,
+				"mode": "Floatbeat",
+				"codeOriginal": "t||($=$$=$a=$b=0),G=R=>4*t*16384/48e3*2**(R/12),f=(R,S)=>{g=0;R[S].forEach(_=>(V=G(_)*PI/128,g+=sin(sin(V)+V*2)*32));return g;},l=1.15*t/3,v=G(y=[5,1,6,1,7,1,8,1,3,0,6,0,7,0,8,0,-2,5,6,5,7,5,8,5,-2,1,6,1,7,1,8,1][l>>12&31]-5),(F=$+=$$+=((v%64-(v-l/64*(1+!(-l&114688)*!!(l&12288)))%128)-$/2-$$*1)/9,Q=($a+=$b+=(random()-.5-$a/3-$b)/4)*(1/exp((l+8192)%16384/512)*3%1)*2,sin(sin(v*PI/128)-F/(32+l/16%256)/2)*32+sin(cbrt(l%4096)*8)*32*(l/8192%1-1)+random()*((l/8192+.5)%1-1)**5*64+f([[-4,0,8],[-5,-2,7],[-4,-7.04,5],[1,-11,5]],[3&l>>15])*(l%8192)/8e3+Q*64)/128"
+			},
+			{
+				"name": "Squarelodybass",
+				"remix": {
+					"author": "hcdphobe",
+					"name": "short melody of 24 oras",
+					"url": "https://www.reddit.com/r/bytebeat/comments/vrn5o6/short_melody_of_24_oras/"
+				},
+				"url": "https://dollchan.net/btb/res/163.html#8950",
+				"date": "Aug 29, 2025",
+				"sampleRate": 44100,
+				"codeOriginal": "u=t,(t>>=1)||(a=b=c=d=0),((t*(t%25)|t>>6)&48)+(((t>>5&255)*(t>>3&127)*(t&8192&&t)|t>>6)&192)+(t*4*2**((1&u?[a=16,13,18,16,b=15,8,11,10,c=8,6,3,1,d=1,3,-4,1][15&t>>12]:[a,b,c,d+12][3&t>>14]-(4096&t?36:48))/12)&128)"
+			}
+		]
+	},
     {
         "author": "Decent-Manager-6169",
         "children": [
@@ -8065,7 +8192,7 @@
 		"fileOriginal": true
 	},
     {
-        "author": "insanity696420",
+        "author": "Insanity (insanity696420)",
         "children": [
             {
                 "name": "worst ever remix of 736367373537",
@@ -8193,6 +8320,15 @@
                 "fileOriginal": true
             },
             {
+                "name": "N3KN1S FG1HT",
+                "date": "Jan 23, 2026",
+				"description": "Reposted On ”Aug 18, 2026”",
+                "url": "https://www.bytebeat.cloud/post/32a1fbea-c93f-4c42-80b9-d11f92a04ba7",
+                "mode": "Floatbeat",
+                "sampleRate": 44100,
+                "codeOriginal": "tt=t*2,ns=x=>sign(sin((t/x|0)**5.6)),j=(x,y)=>x&&atan(tan(t*PI/512*2**(y/12)*1.5**x))+j(x-1,y),((random()-.5)*(1-tt/8192%1)**.7*4+j(((tt>>16&7)+2),[0,5,-3,7][tt>>19&3]))/4*min(.7,(tt/32768%1)*1.4)+sin((tt%32768)**.1*128)*(1-tt/32768%1)**4+((ns(3)+ns(2)/3)*(1-tt/32768%1)*!!(tt&32768)/3*min(1,(tt/32768%1)*7))"
+            },
+            {
                 "name": "sinus and... drums?",
                 "url": "https://www.bytebeat.cloud/post/07084444-6af3-4fd4-933d-bb1f00b95fcc",
                 "mode": "Floatbeat",
@@ -8257,6 +8393,14 @@
                 "sampleRate": 48000,
                 "codeOriginal": "t?0:J=Array(l=12288).fill(x=y=0),d=(s,h)=>(-t/h&2**s-1)/2**s,sns=x=>sin(x+sin(x*2.01)-cos(x/2)),p=S=>sns(t*PI/2**7*(t&65536?1.5:1/3+1)**(t*2%((((j=t/S)>>12&3)^j>>13&3)+((j>>14&7)+1))))*d(((j>>12)%3)+11,S)/S/2,o=max(min(tan((p(2)+p(3)+p(4))*4),1),-1)/4+J[t%l],J[t%l]=o/1.8,(tanh(sin(B=t*PI/512*(1/(t&65536?2:3)+1)**2)/2+sin(B/2)+sin(exp(B/PI*64%256/100))*2)/4+o+(x+=(sin(t*PI/128*(1/(t&65536?2:3)+1)**(t%8))/3-x)/5,y+=(x-y)/5,y)/2)*min(1,t/16384%1*4)**2+tanh(sin((t%16384)**.1*128)*(1-t/16384%1)**4+tanh(sin(((t%16384)+2e3)/(t%16384)-t/60)*4*(1-t/16384%1)**10+(random()-.5)*(1-t/16384%1)**.7)*!!(t&16384))"
             },
+            {
+                "name": "uh oh",
+                "url": "https://www.bytebeat.cloud/post/b92d033f-a01c-465c-ad37-6b19fff2b89d",
+                "mode": "Floatbeat",
+                "date": "Mar 11, 2026",
+                "sampleRate": 35000,
+                "codeOriginal": "(sin(j=t*(1/3+1)**(8-(t>>13&7))*2**(-((t>>17)%6)/12)/8*PI/128)+sin(j*2)+sin(j*4)+sin(j*8)+sin(j*16)+sin(j*64)+sin(j*32)+sin(j*128))/8*(1-t/8192%1)**.3*min(1,t/16384%1*3)**3+(random()-.5)*2*(1-t/4096%1)/2+tanh(sin((t%4096)**.2*32)*'1001001010110010'[t>>12&15]*(1-t/4096%1)**.3*2+(sin((t>>2)**4)+(random()-.5)*2)*2*(1-t/4096%1)/3*'0000100101001000'[t>>12&15])"
+			},
             {
                 "name": "metal hitech",
                 "remix": {
@@ -8568,6 +8712,18 @@
                     "OUT=bc(tanh(out),round(1+abs(sin(t/T*PI/8))**3*8)),",
                     "DISPLAY?thr(`\\nVolume: ${an(OUT)}`,OUT):OUT"
                 ]
+            },
+            {
+                "name": "Unknown object",
+				"url": "https://www.bytebeat.cloud/post/0f369581-67fd-4d4f-9b8e-2103fc7917cd",
+				"description": "BytebeatCloud's Week 40 Submission",
+                "date": "Sep 14, 2026",
+                "mode": "Floatbeat",
+                "sampleRate": 33330,
+                "codeOriginal": [
+					"drm=x=>({k:w=>atan(sin(sqrt(t%w)*1.9)*1.75)*(1-t/w%1)**1.75,s:w=>tanh(sin(sqrt(t%w)*1.9)*(1-t/w%1)**4+(random()-.5)*(1-t/w%1)*cbrt(t/w%1)),h:w=>(sin(t*2)*(1-t/w%1)**8/3+(random()-.5))*(1-t/w%1)**7,0:_=>0})[x],",
+                    "tanh(drm(\"h\")(4096)/1.55+drm(\"k000s00sk000s0s0\"[t>>12&15])(4096)*2)/1.2+((o,i)=>{for(;i<round(3+abs(asin(sin(t*PI/131072)))*10);i++){o+=(x=>atan(tan(x/(t&1?3:2))))(t*PI/(64+i/56)*2**(([0,5,8,10][i&3]-(b=[0,3,4,1][t>>15&3]))/12+floor(i/4)))};return o})(0,0)/12*(t/16384%1)+atan(tan(3*tanh(cos(t*PI/256*2**(-b/12))/(1+(t>>10&31)))))/4"
+				]
             }
         ]
     },
@@ -8910,6 +9066,59 @@
 			}
 		]
 	},
+	{
+		"author": "AdjectiveNounNumber (Salty_Formal5291)",
+		"children": [
+			{
+				"name": "fingertips",
+				"url": "https://reddit.com//r/bytebeat/comments/1p97qa5/fingertips/",
+				"date": "Nov 28, 2025",
+				"sampleRate": 55700,
+				"codeOriginal": "s=p=>t/3%p>5-sin(t/2**16)*2?0:100,s(100)|s(80)|s(60.3+(-t>>18&1)*6)"
+			},
+			{
+				"name": "Call Of The Wilderness",
+				"url": "https://reddit.com/r/bytebeat/comments/1qf2yal/call_of_the_wilderness/",
+				"date": "Jan 16, 2026",
+				"sampleRate": 48000,
+				"codeOriginal": [
+					"F=q=>2**((n=Math.log2(q)*12,",
+                    "o=Math.floor(n/12),",
+                    "d=n-o*12,",
+                    "(o*12+[0,2,4,5,7,9,11].reduce((a,b)=>Math.abs(b-d)<Math.abs(a-d)?b:a)))/12)",
+                    ",s=t*F((((-t>>6&t>>8)/32)>>1))*2**((4-round(max(log2(t/2),13)-.5))/12)/3,((s&255)/2)+(t*2**((4-round(max(log2(t/2),13)-.5))/12)&63)+(t*2**((-3-round(max(log2(t/2),13)-.5))/12)&63)"
+				]
+			},
+			{
+				"name": "Operator of Fifths",
+				"url": "https://www.reddit.com/r/bytebeat/comments/1qsfgkv/operator_of_fifths/",
+				"date": "Jan 31, 2026",
+				"sampleRate": 48000,
+				"codeOriginal": [
+					"N=10,t?0:d=0,n=1+((t>>14|t>>12^t>>13)& // you can change the & to any operator and it will make a different melody",
+                    "(1+((-t>>13)&7)))%12,A=Array(n).fill(0).map((_,i)=>1.5**i*2**('0153'[t>>16&3]/12)/1.5).reduce((a,c)=>a+((t*c)%256),0)/(3+n/2)-(n-1)*8.5,d=((d*N)+A||0)/(N+1),d"
+				]
+			},
+			{
+				"name": "i am becoming a pro",
+				"url": "https://www.reddit.com/r/bytebeat/comments/1t8t8m2/i_am_becoming_a_pro/",
+				"date": "May 10, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 32000,
+				"slow": true,
+				"codeOriginal": "a=t=>(w=((t*2**(([[10,7,3,0],[7,3,2,-2],[10,8,3,0],[5,2,0,-2]][t*1.64>>17&3][t&3])/12)*'1100110010110011'[t*1.64>>12&15]*1.51||0)%256)/3)*(t>0),r=(t,d=1.1)=>{x=0;for(j=0;j<60;j++)x+=a(t-j**1.1*1187)/(d**j);return x},t||(J=K=L=0),J=(J*4+r(t)+a(t)*1.5)/6,K=(K*3+J)/4,L=(L+K)/2,L/256-1"
+			},
+			{
+				"name": "Something interesting",
+				"url": "https://www.bytebeat.cloud/post/fe2046d6-aba9-4df2-872c-82c88e2e4459",
+				"date": "Oct 3, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 48000,
+				"file": "SaltyFormal.js",
+				"fileOriginal": true
+			}
+		]
+	},
 		  {
 			  "author": "vasz200",
 			  "children": [
@@ -9147,6 +9356,23 @@
                 "codeOriginal": "t||(f=[0,0,0],lp=(a,c)=>(j=i++,f[j]+=(a-f[j])*c),hp=(a,c)=>a-lp(a,c),st=[],cf=[20,25,31.5,40,50,63,80,100,125,160,200,250,315,400,500,630,800,1e3,1250,1600,2e3,2500,3150,4e3,5e3,6300,8e3].map((v,k)=>(st.push([0,0,0,0]),A=10**([-40,-40,-40,-40,-40,-40,-40,-30,-20,-15,-10,-5,0,4,8,12,15,18,15,12,8,4,0,-2,-4,-6,-8][k]/40),w=2*PI*v/44100,a=w/7,c=-2*cos(w),z=1+a/A,[(1+a*A)/z,c/z,(1-a*A)/z,c/z,(1-a/A)/z]))),i=0,tanh(sin(1.4*sqrt(t%32768)))*exp(-t/4096%8)+hp(random()*(1.4**(-t/512%8)/4)*('00101000001010110000'[t>>12&15]),.6)*2+((l=t%32768,n=l<400?exp(-l/100):l<900?exp(-(l-500)/100)*.8:l<1500?exp(-(l-1e3)/100)*.7:exp(-(l-1500)/1111)/2,s=(random()*2-1)*n,cf.map((x,k)=>(S=st[k],y=x[0]*s+x[1]*S[0]+x[2]*S[1]-x[3]*S[2]-x[4]*S[3],S[1]=S[0],S[0]=s,S[3]=S[2],S[2]=y,s=y)),s/6*(t>>15&1)))"
             },
             {
+                "name": "panic",
+                "url": "https://www.bytebeat.cloud/post/d7d0a90e-abff-4f74-9bf9-7fe5787b83ad",
+                "date": "Jul 24, 2026",
+                "sampleRate": 9500,
+				"c": true,
+                "codeOriginal": "((255*(t>>5&t>>2)&255)/3^4000/((t^t/16+t)&4095|1)+((t/5<<t/2)/5&255)*(-t>>9&7)/600*(t>>5&64))+(((t>>9^(t>>9)-1^1)%13*t)/16*(t>>11&64)&255)/4^(t*(t/(t&16384?t&8192?7+1/2:6:8)&3)&-t>>(t&4096?3:4)&255)/3*(t>>18&1)"
+            },
+            {
+                "name": "if li giv u lemon mak leonarde",
+                "url": "https://www.bytebeat.cloud/post/a4323bc9-dc07-40d2-b1b0-acfaa180c1f1",
+                "date": "Aug 16, 2026",
+				"mode": "Floatbeat",
+                "sampleRate": 48000,
+				"starred": 1,
+                "codeOriginal": "t||(z=[0],lp=(a,c)=>(fi=i++,z[fi]+=(a-z[fi])*c)),i=0,g=t=>tanh(32*sin(t*8)),f=t=>(sin(8*sqrt(t%512))),f=t=>max(min(tanh(2*sin(1.6*sqrt(t/1.5%16384)))*70**(-(t/4096/1.5)%4)*60+sin((t*1.5|7)*(t*1.5|7))*8**(-(t/4096/1.5)%4)*6,1),-1)/2,lp(f(t*(t<=334000?1.2**(-t/64000)*32:(t/1.5>>14&1)?0.2:1))/2+tanh(2*sin(2*sqrt(t/1.5%16384)))*exp(-(t/4096/1.5)%4)/2+((t/128*2**(((t/2000&3)*(t/4000&7)*2)/12))&1)*((t/16384/1.5&15)==5?1:0)/8*(t<=334000?0:1),min(1,t/(2**20)))"
+            },
+            {
                 "name": "unsigned byte song",
                 "url": "https://bytebeat.cloud/post/ffde2dd2-8460-41d9-ba28-2a9c977f515e",
                 "date": "Aug 26, 2026",
@@ -9170,14 +9396,47 @@
 			},
             {
 				"name": "boi",
-                "url": "https://bytebeat.cloud/post/05369a99-ba44-4ee6-adc6-d050114dbcf8",
+                "url": "https://www.bytebeat.cloud/post/48891c89-32ae-4946-b85a-681c09a6eb44",
                 "date": "Sep 10, 2026",
 				"mode": "Floatbeat",
 				"sampleRate": 48000,
 				"starred": 2,
                 "codeOriginal": "t*=1.4,t||(F=[],f=0,lp=(a,c)=>(i=f++,F[i]??=0,F[i]+=(a-F[i])*c)),f=0,a=t/64*2**(([-2,1,6,5,5,6,1,-3][t>>15&7])/12),atan(tanh(2*tanh(lp(lp(tanh(sin(a*PI)-cos(a/4*PI*(t&(t>>12&7)))*1.2**(-t/8192%4)*4)/2,.3),.1)*4+.4)*2+(sin(a/2*PI-cos(a*PI*2)*2)/2*exp(-t/4096%4)*4)*(((t>>14|t>>10)%(t>>13&9))&1)*8)+tanh(((t>>6&1)*(t/1.5>>5&1))*((t>>16&3)==3?3:8)**(-t/((t>>16&3)==3?4096:8192)%4)*32+cbrt(sin(sqrt(t%16384)))*8-sin(8*a+cos(a*PI))*2.2**(t/8192%4))*2**(-t/((t>>16&3)==3?4096:8192)%4)*8*(t>>19&1)+max(min(tanh(2*sin(1.6*sqrt(t%32768)))*70**(-(t/8192)%4)*60+sin((t*1.5|7)*(t*1.5|7))*8**(-(t/8192)%4)*6,1),-1)/2*(t>>15&1)*3)/2"
+			},
+            {
+                "url": "https://www.bytebeat.cloud/post/621b272c-0b9a-44db-8953-8094537bdaf9",
+                "date": "Sep 18, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 48000,
+				"starred": 2,
+                "codeOriginal": "t||(m=32767.5,b=Array(m+.5).fill(0),r=0,F=[],f=0,lp=(a,c)=>(i=f++,F[i]??=0,F[i]+=(a-F[i])*c)),rv=(x,w=.5,f=.9,d=.9)=>(i=t&m,y=(b[(i-1231)&m]+b[(i-2347)&m]+b[(i-3571)&m]+b[(i-4801)&m])/4,r+=(y-r)*d,b[i]=x+r*f,x*(1-w)+y*w),A=t/64*2**(([1,3,5,7][((t>>17&t>>15)-(t>>15&7)^(t>>14)+(t>>15|t>>13)/2)&3])/12),C=t=>tanh(sin(A/2+cos(A*PI)*64**(-t/16384%4)+sin(A*4)*1.5**(-t/8192%8))*(sin(t/(2**15)*PI)*16**(-t/8192%4)+.6)*2**(-t/8192%4))/4,rv((sin(cos(t/31+sin(t/10e3)*16)+cos(t/PI/16)*8-sin(t/1e4*sqrt(14))*32)/4)/8)*16**(t/65536%4)/8192+rv(((C(t*4)+C(t+2048)+C(t/2+4096)+C(t/4+6144))*sin(t/2**19)**2)/2)"
+			},
+            {
+                "url": "https://www.bytebeat.cloud/post/b9a1ed6c-656f-40e1-93f2-f3c6bed24815",
+                "date": "Oct 16, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 48000,
+                "codeOriginal": "A=1.5**(-t/(2**(12-\"01000011110000000100001111000011\"[t*1.25>>14&31]))*1.25%4),g=t=>tanh(sin(t/512*PI*2**((-'05054444'[t*1.25>>15&7])/12-5**(-t/4096*1.25%4)/1e4))*2)*(-t*1.25>>14&1)||0,g(g(t)*2e3)*1.2**(-t/4096*1.25%4)/2+((t/128*2**([-5,0,3][\"111100221111111111110022111111221111002211111111111100221111111\"[t*1.25>>13&63]]/12)+10**(-t/4096*1.25%4)*8*((t*1.25>>14&15)==15))%2-1||0)/4*A*2"
+			},
+            {
+				"name": "malfunctin",
+                "url": "https://www.bytebeat.cloud/post/dd235777-60a2-4972-a764-3d76aaf09f9a",
+                "date": "Nov 15, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 34000,
+				"starred": 2,
+                "codeOriginal": "atan(sin(2*sqrt(t%16384))*10**(-t/8192%2)+tanh(2*sin(sqrt(t%16384)*PI))*10**(-t/8192%2)*cos((t|1)>>(t/((t>>12&7|1)+(t>>17&1))|1))*4**(t/8192%2)/10*'11111100000000110000110000000000110011000000001100001100000000001111110000101011000011000000101011001100000010110010110000000000'[t>>11&127]*15+random()/2*'00001000000010000000100000001001'[t>>12&31]+(t/16384*(t>>3&15|1)*(1<<((t>>15^t>>14^(-t>>13))&(t>>14&1?5:3))))%1*exp(t/4096%4)/20-.5)*4"
+			},
+            {
+				"name": "1000 Terajoules",
+                "url": "https://www.bytebeat.cloud/post/bc6dd370-1e89-42af-b4f5-3ab2b4a17b0d",
+                "date": "Nov 21, 2026",
+				"mode": "Floatbeat",
+				"sampleRate": 48000,
+				"starred": 2,
+                "codeOriginal": "z=48e3,t||(F=[],f=0,lp=(a,c,q)=>(i=f++,F[i]??=[0,0],F[i][0]+=c*F[i][1],F[i][1]+=c*(a-F[i][0]-q*F[i][1]),F[i][0]),bl=Array(z).fill(0),p=0),f=0,s=(sin(t/1024*PI*((t>>15&7|t>>13)&7)&7-cos(t/116)*((t>>15&13|t>>12)&7))*(t>>17&1?1:1.5)**(t/16384%4)),r=(p-12e3+z)%z,l=s+bl[r]*.7,bl[p]=l/2,p=(p+1)%z,lp(bl[r],min(t/4e6,.4),1)"
 			}
-                ]
+        ]
     },
     {
         "author": "pck404",
@@ -9692,6 +9951,15 @@
                 "codeOriginal": "t2=t/2,[127*sinf(t/4)%256*(t%16384/16384)^128|t>>8^128^tanh((sinf(t2*3)+sinf(t2*[7,6,5,4][[t>>17]%4])+sinf(t2*2))*2)*128|1/sinf(sqrt(2e3*(t&8191)))*[1,0,0,0,1,0,0,1,1,0,0,1,1,0,1,0][[t>>13]%16],(127*sinf(t/4)%256*(t%16384/16384)^128|t>>8^128^tanh((sinf(t2*3)+sinf(t2*[7,6,5,4][[t>>17]%4])+sinf(t2*2))*2)*128|1/sinf(sqrt(2e3*(t&8191)))*[1,0,0,0,1,0,0,1,1,0,0,1,1,0,1,0][[t>>13]%16])*1.23]"
             },
             {
+                "name": "asdasdasd im out of ideas but i made this",
+                "url": "https://www.reddit.com/r/bytebeat/comments/1qibd7u/asdasdasd_im_out_of_ideas_but_i_made_this/",
+                "date": "Jan 20, 2026",
+                "sampleRate": 61000,
+                "stereo": true,
+                "exotic": true,
+                "codeOriginal": "a=t^t*1.01>>2^t*2+(t^t*1.01>>2^t*2)*2, [a%256*(1-cosf(t%65536/[128,128,64,64,32,Infinity,Infinity,Infinity,8,8,16,16,32,32,48,48][[t>>13]%16]))|a%256*(1-t%8192/8192)*[0,0,0,0,0,1,1,1,0][[t>>13]%16]|(1272*sinf(random()*127))%256*(1-cosf(t%16384/64))*[0,0,1,0][[t>>14]%4]|3/sinf(cbrt(18e7*(t&8191)))*[1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,1,1,0,1,0][[t>>13]%32]|127*sinf(t/4)%256*(t%16384/16384)^128,(a%256*(1-cosf(t%65536/[128,128,64,64,32,Infinity,Infinity,Infinity,8,8,16,16,32,32,48,48][[t>>13]%16]))|a%256*(1-t%8192/8192)*[0,0,0,0,0,1,1,1,0][[t>>13]%16]|(1272*sinf(random()*127))%256*(1-cosf(t%16384/64))*[0,0,1,0][[t>>14]%4]|3/sinf(cbrt(18e7*(t&8191)))*[1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,1,1,0,1,0][[t>>13]%32]|127*sinf(t/4)%256*(t%16384/16384)^128)*1.01]"
+            },
+            {
                 "name": "NaN-step",
                 "mode": "Floatbeat",
                 "url": "https://www.reddit.com/r/bytebeat/comments/1qvuw75/nanstep/",
@@ -9743,6 +10011,19 @@
                 ]
             },
             {
+                "name": "yeah",
+                "mode": "Floatbeat",
+                "url": "https://www.reddit.com/r/bytebeat/comments/1rvr2lj/yeah/",
+                "date": "Mar 16, 2026",
+                "sampleRate": 48000,
+                "exotic": true,
+                "starred": 1,
+                "codeOriginal": [
+                    "i=0,",
+                    "v=f=>i?min(max(f)):atan(tanh(f)),x=[128,32,128,128,128,32,128,128,128,128,128,64,128,32,128,64][[t>>14]%16],v((sin(sin(sin(sinf(t)*'10'[[t>>9]%2]+sinf(t*6)*'01'[[t>>9]%2]*3+tanf(t/8)*5)*sinf(t/x)*2+sinf(t/4)*sinf(t/x)*8)*sinf(t/x)*3+sinf(t/4)*sinf(t/x)*sinf(t/1024)*4)/2+tan(sinf(sqrt(5e3*(t&32767)))*exp(1-t%32767/1032))*2+tanh(sinf(random()*32))%256*exp(1-t%32768/16276)/2+tanh(sinf(t**sin(t*1.5>>1)))%256*exp(1-t%8192/2192)/2+tanh(tan(sinf(sqrt(10e3*(t&16383)))%256*exp(1-t%16384/1638))+sinf(t**sin(t*1.5>>2))%256*(1-t%16384/16384))*'0010'[[t>>14]%4]+sinf(t**sin(t*1.5))%256*exp(1-t%16384/16384)*'01'[[t>>14]%2]/5+sinf(t/4)%256*(t%32768/32768)/2)/1.6)*1.2"
+                ]
+            },
+            {
                 "name": "aa",
                 "mode": "Floatbeat",
                 "url": "https://www.reddit.com/r/bytebeat/comments/1s58n0j/aa/",
@@ -9754,6 +10035,24 @@
                     "h=(f,v)=>(a=[1.25,1.25,1.2,1.25][[t>>16]%4],z=[1,.94,1.25,1.115][[t>>16]%4]*f*[1,a*.998,1.501][[t>>v>>0]%3]/2,x=(exp(t%16384/16384)*317*20*z*'1'[[t>>14]%4])||t*z,atan(tanf(x))/2),",
 "((h(2,12)/3+h(1,0)/2)%256*exp(t%32768/8192)/2+tanh(sinf(t*[1,.94,1.25,1.115][[t>>16]%4]/4)%256*exp(t%32768/7192)/3)/1.2+tanh(sinf(t*[1,.94,1.25,1.115][[t>>16]%4]/2)%256*exp(t%32768/7192)/3)/4.2+tan(sinf(sqrt(5e3*(t&8191)))*'1000'[[t>>13]%4]%256*exp(1-t%8192/1029))*5+(sinf(sqrt(5e3*(t&16383)))%256*exp(1-t%16384/1632)*2+tanh(sinf(t**sin(t*1.5>>1)))%255*exp(1-t%16384/2632))*'0010'[[t>>14]%4])*3"
                 ]
+            },
+            {
+                "name": "idk what to name this a3erawrui329mju5982ub98",
+                "mode": "Floatbeat",
+                "url": "https://www.reddit.com/r/bytebeat/comments/1s6bqo6/idk_what_to_name_this_a3erawrui329mju5982ub98/",
+                "date": "Mar 28, 2026",
+                "sampleRate": 48000,
+                "exotic": true,
+                "starred": 1,
+                "codeOriginal": [
+                    "e=x=>sinf(t/1.03*1.17*x*2)%256*(1-t*([2,2,2][[t>>13]%16]||.125)%16384/19384)%256*(1-t%4095/6192)*2,",
+                    "s=x=>(e(1*x)),",
+                    "z=b=>s([1.03,1.3,1.55,1.94][[t>>13]%16]*b||1.94*b)/2,",
+                    "d=zz=>(sinf(t/1.03*1.17*1.95*zz)+sinf(t/1.03*1.17*1.95*zz*1.5)+sinf(t/1.03*1.17*1.95*.8*zz))/4,",
+                    "l=12e3,",
+                    "t?0:A=Array(l).fill(0),",
+                    "((A[t%l]=((z(1)+z(.5)/5)/2)+A[t%l]/2+(d(1.5*2)/7+d(1.5))%256*(1-t%8192/8192)*\"1101\"[[t>>13]%4]*\"01\"[[t>>15]%2])+sinf(sqrt(17e5*exp(1-t%8192/422)))*\"1001000101010000\"[[t>>13]%16]/2+sinf(random()*2)%256*(1-t%8192/8192)+sinf(t**sin(822*exp(1-t%16384/8634)*2>>1))%256*exp(1-t%16384/3819)/2*\"0011\"[[t>>13]%4]/4+sinf(random()*8)*(1-t%8192/8192)+sinf(sqrt(10e4*exp(1-t*1.03*1.14*16*[1,1.12,.84,.94][[t>>17]%4]%16384/1624)))/4)/2"
+				]
             }
         ]
     },
@@ -10206,39 +10505,6 @@
 			}
         ]
     },
-	{
-		"author": "AdjectiveNounNumber (Salty_Formal5291)",
-		"children": [
-			{
-				"name": "Operator of Fifths",
-				"url": "https://www.reddit.com/r/bytebeat/comments/1qsfgkv/operator_of_fifths/",
-				"date": "Jan 31, 2026",
-				"sampleRate": 48000,
-				"codeOriginal": [
-					"N=10,t?0:d=0,n=1+((t>>14|t>>12^t>>13)& // you can change the & to any operator and it will make a different melody",
-                    "(1+((-t>>13)&7)))%12,A=Array(n).fill(0).map((_,i)=>1.5**i*2**('0153'[t>>16&3]/12)/1.5).reduce((a,c)=>a+((t*c)%256),0)/(3+n/2)-(n-1)*8.5,d=((d*N)+A||0)/(N+1),d"
-				]
-			},
-			{
-				"name": "i am becoming a pro",
-				"url": "https://www.reddit.com/r/bytebeat/comments/1t8t8m2/i_am_becoming_a_pro/",
-				"date": "May 10, 2026",
-				"mode": "Floatbeat",
-				"sampleRate": 32000,
-				"slow": true,
-				"codeOriginal": "a=t=>(w=((t*2**(([[10,7,3,0],[7,3,2,-2],[10,8,3,0],[5,2,0,-2]][t*1.64>>17&3][t&3])/12)*'1100110010110011'[t*1.64>>12&15]*1.51||0)%256)/3)*(t>0),r=(t,d=1.1)=>{x=0;for(j=0;j<60;j++)x+=a(t-j**1.1*1187)/(d**j);return x},t||(J=K=L=0),J=(J*4+r(t)+a(t)*1.5)/6,K=(K*3+J)/4,L=(L+K)/2,L/256-1"
-			},
-			{
-				"name": "Something interesting",
-				"url": "https://www.bytebeat.cloud/post/fe2046d6-aba9-4df2-872c-82c88e2e4459",
-				"date": "Oct 3, 2026",
-				"mode": "Floatbeat",
-				"sampleRate": 48000,
-				"file": "SaltyFormal.js",
-				"fileOriginal": true
-			}
-		]
-	},
     {
         "author": "Slinx92 (RealZynx92)",
         "name": "stereo chords based on 0b5vr's 128 voices generator",
@@ -11579,6 +11845,40 @@
         ] 
     },
     {
+        "author": "fin",
+        "children": [
+            {
+                "name": "Badinerie - Flute",
+                "url": "https://www.bytebeat.cloud/post/f29db98f-55d2-44b7-96f2-b90b1c7af2b7",
+                "date": "Jun 30, 2026",
+				"sampleRate": 32000,
+				"starred": 2,
+				"big": true,
+                "file": "fin.js",
+		        "fileOriginal": true
+			},
+            {
+                "name": "Swan",
+                "url": "https://www.bytebeat.cloud/post/0e3654f4-1078-4d89-8ba7-8f6bca3d63c6",
+                "date": "Jun 30, 2026",
+				"sampleRate": 32000,
+				"starred": 1,
+				"big": true,
+                "file": "fin-1.js",
+		        "fileOriginal": true
+			},
+            {
+                "name": "Badinerie - Cello",
+                "url": "https://www.bytebeat.cloud/post/e7b51b59-dac2-461e-90f8-ee107ed04601",
+                "date": "Jul 1, 2026",
+				"sampleRate": 32000,
+				"big": true,
+                "file": "fin-2.js",
+		        "fileOriginal": true
+			}
+        ] 
+    },
+    {
         "author": "astolfo671games",
         "children": [
             {
@@ -11668,7 +11968,40 @@
                 "sampleRate": 32000,
                 "c": true,
                 "codeOriginal": "(t<1<<18?t>>9:683)*((((t*=t<1<<18?t>>8:1)>>1&213)+(((t-=1<<18)>>1&63)>(t>>11&63))*63+((t^t*6)*815>>9&63)+(t*12/((t>>18&3)+(t>>9&3)+(t>>8&1)+1)&85))*(3*~t>>8&63)*(t>>11&7)*!!(~t>>14&63)/444+(((t^t*6)*85>>9&63)>>(t>>14&15))+((~t>>(t>>7)&255)>>(t>>9)))/683"
-            }
+            },
+			{
+				"name": "C-Compatible Slide CHAOTIC Melódica 3",
+				"url": "https://www.bytebeat.cloud/post/f02b97b2-d236-4ccb-8010-3d41c6028b20",
+				"date": "Nov 1, 2026",
+				"sampleRate": 32000,
+				"c": true,
+				"codeOriginal": "(15802351>>(t*25<<(t>>19&1))/(t>>12&15^3?~t>>16&7?~t&57344?(t>>13&7)%6?85-97221%(t>>11&28^19):527933105%(t>>13&27^44)+91:7163600%(t>>16&3|128):1929264675%(t>>13&7|40)+45:80)%32&(t&12288)>=t>>20^16383/(t&16383|1)&t>>20>0)<<7|t*12/(60%(t>>15&6|16)+46)&127"
+			},
+			{
+				"name": "ＵLTRAＭEGAＴERAＢANG",
+				"url": "https://www.bytebeat.cloud/post/41eac059-58f4-427e-a344-a68863ec57b3",
+				"date": "Nov 9, 2026",
+				"sampleRate": 32000,
+				"c": true,
+				"codeOriginal": "~t>>14&31?((t>>7>>(0-t/(6-(t>>12&3))&t*(18^(t>>15&3)*3/4)/12)/4%32&~-(t>>(t>>14-(t>>19)*3%4&7))&127)+(t*(18^(t>>15&3)*3/4)/24&t>>7&63)+((t^t*6)*821>>8&63)*(~t>>9&7)*(t>>11&7)/32)*(t>>19?40:t>>14)/40+(t>>19?393216/(t&16383|1)&127:0):t*(t>>9&31)/2&0-t/32&99"
+			},
+			{
+				"name": "Legacy",
+				"url": "https://www.bytebeat.cloud/post/1da5193a-3a51-4d80-a099-f381e4b095a7",
+				"date": "Nov 20, 2026",
+				"sampleRate": 44100,
+				"c": true,
+				"codeOriginal": "(t>>16&1>t>>20?0:(t*(t>>6&7)%127+~(t^t>>8|-256))*(t*3/(2845411532>>(t>>14&28)&15)&255)/768+((t+(t>>6&63^(t&4096)/65))*6/(2845411532>>(t>>14&28)&15)&51))+(t*(t>>17&2^6)/(3+(t>>12&3))&45)*(t>>18&7)/7+(~t>>16&31?(t^t*6)*91>>9&63:0)*(~t>>10&7)*(~t*3>>13&7)/32"
+			},
+			{
+				"name": "We Long",
+				"description": "We long for the future.",
+				"url": "https://www.bytebeat.cloud/post/0ce59d59-b177-4bdf-9874-10c2c67c8caf",
+				"date": "Dec 13, 2026",
+				"sampleRate": 48000,
+				"c": true,
+				"codeOriginal": "(~t>>15&31?((t+!(~t>>17&3)*t/9^t>>8|t*2/(8|'0021'[t>>17&3]&3))&255)*(t>>9&63)/99+(('8767666656555545'[t>>13&15]*13-'8616262616181848'[t>>13&15])%144*t>>7-!(t&6144)&50)*(t>>18?8:t>>15)/8:0)+(((t^t*6)&8191)*(t>>13&3?~t>>6&16383:t>>8&128|9)>>12&7)*(~t>>10&7)"
+			}	
         ]
     },
     {
@@ -12189,6 +12522,8 @@
 	},
 	{
 		"author": "Caseium",
+		"children": [
+			{
 		"name": "Robert inspired beat + Drums",
 		"remix": {
 			"name": "robert inspired beat",
@@ -12200,5 +12535,33 @@
 		"c": true,
 		"description": "\"this wasn't actually made on October 2026, I probably made this in like August or September, but I cant exactly remember.\" - Caseium",
 		"codeOriginal": "((t%45|t>>9)&(t%57|t>>6)&(t%38|t>>11)&63)<<2|(int)(3E5/(t&8191)&64)+(t&8192?((t>>2)*(t>>2)*(t>>2)/8&128)%256*(1-t%16383/32767):1)+(t&8192?(t*t*t/256&36)%256*(1-t%8191/8191):1)"
+	},
+	{
+		"date": "Nov 14, 2026",
+		"children": [
+			{
+				"name": "WIP",
+				"url": [
+					"https://www.youtube.com/watch?v=sDm6DhzNJHU",
+					"https://www.bytebeat.cloud/post/7dd14fcc-e83a-4410-8983-149a04845808"
+				],
+				"sampleRate": 20000,
+				"codeOriginal": "t*(('^··^·^··^··^·^··^··^·^··^··^·^··*££*£*££*££*£*££^··^·^··^··^·^··'.charCodeAt(t>>11&63)))/76"
+			},
+			{
+				"name": "90. Don't inspect a box using a TV",
+				"url": "https://www.bytebeat.cloud/post/1fbd21ee-30e4-4fbc-ab0b-ea4487adf6e7",
+				"remix": {
+					"name": "89. Do not check the temperature in degrees",
+					"author": "AdvasterBytesBread",
+					"url": "https://www.bytebeat.cloud/post/97776e60-595a-420d-b179-b2b463e96cd7"
+				},
+			"sampleRate": 16000,
+			"c": true,
+			"codeOriginal": "(t>>0)*(15&(0xdeadab1edbed>>(t>>11&31)))"
+			}
+		]
 	}
+		]
+			}
 ]
