@@ -965,6 +965,14 @@
         "author": "Caseium",
         "children": [
             {
+                "name": "cursed postfix witchcraft???",
+                "url": "https://www.touchbit.xyz/#s=8192&bb=5d000001001400000000000000003a0803d82015ee0717da103ef0fa52487f8c42833bffffe7a70000",
+                "date": "Oct 27, 2026",
+                "mode": "postfix",
+                "sampleRate": 8192,
+                "codeOriginal": "t >> * 8191 ^ * >> |"
+            },
+            {
                 "name": "Some kind of weird square wave?",
                 "url": "https://www.touchbit.xyz/#s=8192&bb=5d000001001500000000000000003a08032389d725840dbb53b949ef0b2b3f9c87a38af8f7e5ffffbd170000",
                 "date": "Oct 29, 2026",
